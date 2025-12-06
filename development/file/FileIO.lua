@@ -5,14 +5,14 @@ local log = Helper_log.log
 ----------------------------------------------------------------
 -- FileIO (FicsIt Network compatible)
 -- - Auto-Mount of /dev/* on self.root (Default: "/srv")
--- - Consistent returns: ok, result|nil, err
+-- - Returns: ok, result|nil, err
 -- - exists / isFile / isDir / list / mkdir / rm
 -- - readAllText / readAllBinary / writeText / appendText / writeBinary(/Array)
 -- - copy / move / tryRead*
 ----------------------------------------------------------------
 
 --------------------------------
--- FileIO-Klasse
+-- FileIO-Class
 --------------------------------
 
 ---@class FileIO
